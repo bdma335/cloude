@@ -1,5 +1,5 @@
 {
-  "cycle": 257,
+  "cycle": 258,
   "findings": [
     {
       "url": "https://github.com/topics/free-online-tools",
@@ -28,7 +28,7 @@
       ]
     },
     {
-      "url": "https://github.com/topics/browser-tools",
+      "url": "https://github.com/topics/web-tools",
       "score": 7,
       "title_terms": [
         "imports",
@@ -54,7 +54,7 @@
       ]
     },
     {
-      "url": "https://github.com/topics/web-tools",
+      "url": "https://github.com/topics/browser-tools",
       "score": 6,
       "title_terms": [
         "imports",
