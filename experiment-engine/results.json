@@ -1,5 +1,5 @@
 {
-  "cycle": 261,
+  "cycle": 262,
   "findings": [
     {
       "url": "https://github.com/topics/free-online-tools",
@@ -13,6 +13,8 @@
         "com",
         "assets",
         "react-",
+        "fde",
+        "abb",
         "react-dom",
         "https",
         "github",
@@ -20,11 +22,9 @@
         "com",
         "assets",
         "react-dom-",
+        "ada",
         "react-dom",
-        "client",
-        "https",
-        "github",
-        "githubassets"
+        "client"
       ]
     },
     {
@@ -39,6 +39,8 @@
         "com",
         "assets",
         "react-",
+        "fde",
+        "abb",
         "react-dom",
         "https",
         "github",
@@ -46,11 +48,9 @@
         "com",
         "assets",
         "react-dom-",
+        "ada",
         "react-dom",
-        "client",
-        "https",
-        "github",
-        "githubassets"
+        "client"
       ]
     },
     {
@@ -65,6 +65,8 @@
         "com",
         "assets",
         "react-",
+        "fde",
+        "abb",
         "react-dom",
         "https",
         "github",
@@ -72,11 +74,9 @@
         "com",
         "assets",
         "react-dom-",
+        "ada",
         "react-dom",
-        "client",
-        "https",
-        "github",
-        "githubassets"
+        "client"
       ]
     }
   ],
