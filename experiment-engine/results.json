@@ -1,6 +1,59 @@
 {
-  "cycle": 304,
-  "findings": [],
+  "cycle": 305,
+  "findings": [
+    {
+      "url": "https://github.com/topics/web-tools",
+      "score": 7,
+      "title_terms": [
+        "imports",
+        "github",
+        "wp-runtime",
+        "https",
+        "github",
+        "githubassets",
+        "com",
+        "assets",
+        "wp-runtime-",
+        "react",
+        "https",
+        "github",
+        "githubassets",
+        "com",
+        "assets",
+        "react-",
+        "fde",
+        "abb",
+        "react-dom",
+        "https"
+      ]
+    },
+    {
+      "url": "https://github.com/topics/browser-tools",
+      "score": 7,
+      "title_terms": [
+        "imports",
+        "github",
+        "wp-runtime",
+        "https",
+        "github",
+        "githubassets",
+        "com",
+        "assets",
+        "wp-runtime-",
+        "react",
+        "https",
+        "github",
+        "githubassets",
+        "com",
+        "assets",
+        "react-",
+        "fde",
+        "abb",
+        "react-dom",
+        "https"
+      ]
+    }
+  ],
   "rules": {
     "objective": "discover legitimate zero-investment online earning experiments",
     "hard_reject": {
